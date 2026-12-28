@@ -6,8 +6,6 @@
 
 ---
 
-### 🏆 Certificações
-
 <!--START_SECTION:badges-->
 [<img src="https://images.credly.com/size/80x80/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" width="80" height="80">](https://www.credly.com/badges/0858f4b2-631d-4ea8-8fb8-c50a4bc6e422)
 [<img src="https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="80" height="80">](https://www.credly.com/badges/e0f8698f-5983-447b-9c45-39028fc7587b)
@@ -89,7 +87,7 @@
 
 ---
 
-## 🏆 Eventos e Reconhecimentos
+## 🏆 Eventos & Comunidade
 
 <a href="https://holopin.io/@diegorondao"><img src="https://holopin.me/diegorondao" alt="@diegorondao&#39;s Holopin board"></a>
 ## 💬 Contato
